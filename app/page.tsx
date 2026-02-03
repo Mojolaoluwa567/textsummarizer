@@ -100,7 +100,7 @@ export default function Page() {
     <>
       {/* Background video */}
       <video autoPlay muted loop playsInline id="bg-video">
-        <source src="/video/backgroundvideo.mp4" type="video/mp4" />
+        <source src="/backgroundvideo.mp4" type="video/mp4" />
       </video>
 
       <main className="page">
